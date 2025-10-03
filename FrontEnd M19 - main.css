@@ -1,0 +1,47 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+}
+
+/*
+ * Bloco de listagem de produtos
+ * O contêiner aplica uma grade para organizar os itens do bloco `produto`.
+ */
+.produtos {
+    max-width: 640px;
+    width: 100%;
+    margin: 56px auto;
+    display: grid;
+    grid-template-columns: 33% 33% 33%;
+    grid-column-gap: 1%;
+}
+
+/*
+ * Bloco `produto` define a aparência geral de cada cartão de produto.
+ * As declarações de estilo específicas dos elementos e modificadores vêm a seguir.
+ */
+.produto {}
+
+/* Elemento que representa a imagem dentro do bloco produto */
+.produto__imagem {
+    width: 100%;
+}
+
+/* Elemento que representa o nome do produto */
+.produto__nome {
+    font-size: 1.2em;
+    margin: 8px 0;
+}
+
+/* Elemento que representa a descrição do produto */
+.produto__descricao {
+    color: gray;
+}
+
+/* Modificador de destaque aplicado ao bloco produto */
+.produto--em-destaque {
+    border: 2px solid gold;
+    padding: 8px;
+    background-color: #ffff42;
+}
